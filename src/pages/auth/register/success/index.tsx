@@ -1,9 +1,10 @@
 import AuthLayout from "@/components/layouts/AuthLayout";
+import RegisterSuccess from "@/components/views/Auth/RegisterSuccess";
 
 const RegisterSuccessPage = () => {
   return (
     <AuthLayout title="Marvent - Register Success">
-      <h1>Registration Successful</h1>
+      <RegisterSuccess />
     </AuthLayout>
   );
 };
